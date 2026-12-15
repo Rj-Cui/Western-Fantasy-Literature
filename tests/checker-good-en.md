@@ -1,0 +1,1 @@
+The bell had not rung in forty years, but tonight it was warm. Mara pressed her palm to the bronze and felt it breathe. Her master had told her the bells kept the old things down. He had not told her they were hungry. Outside, snow buried the city's small noises. The bronze cooled under her hand. Somewhere below the tower, a door opened.
